@@ -11,6 +11,11 @@ project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Maintenance
+
+- Refresh locked Pydantic, PyYAML, PyYAML types, and the CUDA `cuDNN` dependency. Update the CI `setup-uv` action.
+- Use PyAV 18.1.1 to avoid the yanked 18.1.0 release and retain the `metadata_errors` support faster-whisper requires.
+
 ### Added
 
 - Existing-final inspection and explicit SHA-bound acceptance without rerendering
