@@ -5,6 +5,10 @@ updates:
     schedule:
       interval: monthly
     open-pull-requests-limit: 5
+    ignore:
+      # PyAV 19 removed the metadata_errors argument used by faster-whisper.
+      - dependency-name: av
+        update-types: [version-update:semver-major]
 
   - package-ecosystem: github-actions
     directory: /
