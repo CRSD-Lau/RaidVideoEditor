@@ -11,7 +11,13 @@ project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Security
+
+- Update filelock to 4.3.0 for the three December Dependabot alerts.
+
 ### Maintenance
+
+- Refresh the locked Google API client, Ruff, and Typer. Keep CUDA cuBLAS 12.9.2.10 for its Windows x64 wheel.
 
 - Refresh locked Pydantic, PyYAML, PyYAML types, and the CUDA `cuDNN` dependency. Update the CI `setup-uv` action.
 - Use PyAV 18.1.1 to avoid the yanked 18.1.0 release and retain the `metadata_errors` support faster-whisper requires.
