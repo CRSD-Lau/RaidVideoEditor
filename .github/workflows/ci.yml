@@ -32,6 +32,9 @@ jobs:
       - name: Check dependency lock
         run: uv lock --check
 
+      - name: Verify Windows GPU lock resolves without installation
+        run: uv sync --frozen --extra intelligence --extra intelligence-gpu --python-platform windows --dry-run --offline --no-python-downloads
+
       - name: Install locked base and development dependencies
         run: uv sync --extra dev --frozen
 
